@@ -1,0 +1,2 @@
+rootProject.name = "admin-zvi-apk"
+include ':app'
